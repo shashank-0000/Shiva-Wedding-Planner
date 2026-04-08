@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services | Shiva Wedding Planner</title>
+    <meta name="description" content="Explore our premium wedding services including stage decoration, tent setup, lighting, catering, and full wedding planning in Amethi.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'velvet-mehroon': '#800020',
+                        'dark-maroon': '#4a0012',
+                        'silver-white': '#f5f5f5',
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-gray-50 text-gray-800 selection:bg-velvet-mehroon selection:text-white">
+
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-400 bg-white py-4 border-b border-gray-200 border-opacity-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 tracking-wide">
+            <div class="flex justify-between items-center">
+                <div class="flex-shrink-0">
+                    <a href="index.html" class="playfair text-2xl md:text-3xl font-bold text-gray-800">
+                        SHIVA <span class="text-velvet-mehroon">WEDDING</span>
+                    </a>
+                </div>
+                <div class="hidden md:flex space-x-8 items-center text-sm font-medium uppercase">
+                    <a href="index.html" class="text-gray-800 hover:text-velvet-mehroon transition">Home</a>
+                    <a href="about.html" class="text-gray-800 hover:text-velvet-mehroon transition">About Us</a>
+                    <a href="services.html" class="text-velvet-mehroon transition">Services</a>
+                    <a href="gallery.html" class="text-gray-800 hover:text-velvet-mehroon transition">Gallery</a>
+                    <a href="testimonials.html" class="text-gray-800 hover:text-velvet-mehroon transition">Reviews</a>
+                    <a href="contact.html" class="btn-premium px-6 py-2 rounded-sm font-semibold tracking-widest text-xs">Let's Talk</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="menu-btn" class="text-gray-800 hover:text-velvet-mehroon focus:outline-none">
+                        <i class="fas fa-bars text-3xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white bg-opacity-95 backdrop-blur-md pb-6 pt-4 absolute w-full border-t border-gray-200 mt-4">
+            <div class="flex flex-col space-y-6 px-4 text-center font-medium uppercase tracking-widest">
+                <a href="index.html" class="text-gray-800 hover:text-velvet-mehroon text-lg">Home</a>
+                <a href="about.html" class="text-gray-800 hover:text-velvet-mehroon text-lg">About Us</a>
+                <a href="services.html" class="text-velvet-mehroon text-lg">Services</a>
+                <a href="gallery.html" class="text-gray-800 hover:text-velvet-mehroon text-lg">Gallery</a>
+                <a href="testimonials.html" class="text-gray-800 hover:text-velvet-mehroon text-lg">Reviews</a>
+                <a href="contact.html" class="text-velvet-mehroon font-bold text-lg border-b border-velvet-mehroon inline-block mx-auto pb-1">Let's Talk</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="pt-32 pb-20 bg-dark-maroon relative overflow-hidden">
+        <div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/stardust.png')] opacity-20 pointer-events-none"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10 slide-up">
+            <h1 class="playfair text-4xl md:text-5xl lg:text-6xl font-bold mb-4">Our <span class="text-gradient">Services</span></h1>
+            <p class="text-gray-600 tracking-widest uppercase text-sm font-medium">Bespoke solutions for your special day</p>
+        </div>
+    </section>
+
+    <!-- Services Grid -->
+    <section class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            
+            <!-- Service Item 1 -->
+            <div class="glass-card rounded-md overflow-hidden group slide-up service-card-trigger cursor-pointer flex flex-col" style="transition-delay: 0.1s" data-title="Wedding Stage Decoration" data-desc="We design breathtaking stage setups tailored to your theme, combining elegant fabrics, stunning floral structures, and premium aesthetics." data-img="assets/stage_decor.png">
+                <div class="h-64 overflow-hidden relative">
+                    <img src="assets/stage_decor.png" alt="Wedding Stage" class="w-full h-full object-cover transition duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-white bg-opacity-40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        <i class="fas fa-search-plus text-4xl text-velvet-mehroon"></i>
+                    </div>
+                </div>
+                <div class="p-8 flex-grow flex flex-col justify-between">
+                    <div>
+                        <h3 class="playfair text-2xl font-semibold mb-3">Wedding Stage Decoration</h3>
+                        <p class="text-gray-600 font-light leading-relaxed mb-6 text-sm">We design breathtaking stage setups tailored to your theme, combining elegant fabrics, structures, and premium aesthetics.</p>
+                    </div>
+                    <span class="text-xs uppercase tracking-widest text-velvet-mehroon font-bold">View Details <i class="fas fa-arrow-right ml-1"></i></span>
+                </div>
+            </div>
+
+            <!-- Service Item 2 -->
+            <div class="glass-card rounded-md overflow-hidden group slide-up service-card-trigger cursor-pointer flex flex-col" style="transition-delay: 0.2s" data-title="Tent / Shamiana Setup" data-desc="High-quality, weather-proof, and beautifully draped tent layouts. Perfect for open-air weddings ensuring guests are comfortable in grand style." data-img="assets/tent_lighting.png">
+                <div class="h-64 overflow-hidden relative">
+                    <img src="assets/tent_lighting.png" alt="Tent Setup" class="w-full h-full object-cover transition duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-white bg-opacity-40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        <i class="fas fa-search-plus text-4xl text-velvet-mehroon"></i>
+                    </div>
+                </div>
+                <div class="p-8 flex-grow flex flex-col justify-between">
+                    <div>
+                        <h3 class="playfair text-2xl font-semibold mb-3">Tent / Shamiana Setup</h3>
+                        <p class="text-gray-600 font-light leading-relaxed mb-6 text-sm">High-quality, weather-proof, and beautifully draped tent layouts to comfortably host your guests in grand style.</p>
+                    </div>
+                    <span class="text-xs uppercase tracking-widest text-velvet-mehroon font-bold">View Details <i class="fas fa-arrow-right ml-1"></i></span>
+                </div>
+            </div>
+
+            <!-- Service Item 3 -->
+            <div class="glass-card rounded-md overflow-hidden group slide-up service-card-trigger cursor-pointer flex flex-col" style="transition-delay: 0.3s" data-title="Lighting Arrangements" data-desc="Transform the venue's ambiance with our specialized lighting setups, from fairy lights and chandeliers to dynamic architectural uplighting." data-img="https://images.unsplash.com/photo-1469371670807-013ccf25f16a?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80">
+                <div class="h-64 overflow-hidden relative">
+                    <img src="https://images.unsplash.com/photo-1469371670807-013ccf25f16a?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Lighting" class="w-full h-full object-cover transition duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-white bg-opacity-40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        <i class="fas fa-search-plus text-4xl text-velvet-mehroon"></i>
+                    </div>
+                </div>
+                <div class="p-8 flex-grow flex flex-col justify-between">
+                    <div>
+                        <h3 class="playfair text-2xl font-semibold mb-3">Lighting Arrangements</h3>
+                        <p class="text-gray-600 font-light leading-relaxed mb-6 text-sm">Transform the venue's ambiance with our specialized lighting setups, from fairy lights to dynamic architectural lighting.</p>
+                    </div>
+                    <span class="text-xs uppercase tracking-widest text-velvet-mehroon font-bold">View Details <i class="fas fa-arrow-right ml-1"></i></span>
+                </div>
+            </div>
+
+            <!-- Service Item 4 -->
+            <div class="glass-card rounded-md overflow-hidden group slide-up service-card-trigger cursor-pointer flex flex-col" style="transition-delay: 0.4s" data-title="Catering Services" data-desc="Delicious multi-cuisine catering presented elegantly. We promise flavors that your guests will remember for years with live counters and pristine service." data-img="https://images.unsplash.com/photo-1555244162-803834f70033?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80">
+                <div class="h-64 overflow-hidden relative">
+                    <img src="https://images.unsplash.com/photo-1555244162-803834f70033?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Catering" class="w-full h-full object-cover transition duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-white bg-opacity-40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        <i class="fas fa-search-plus text-4xl text-velvet-mehroon"></i>
+                    </div>
+                </div>
+                <div class="p-8 flex-grow flex flex-col justify-between">
+                    <div>
+                        <h3 class="playfair text-2xl font-semibold mb-3">Catering Services</h3>
+                        <p class="text-gray-600 font-light leading-relaxed mb-6 text-sm">Delicious multi-cuisine catering presented elegantly. We promise flavors that your guests will remember for years.</p>
+                    </div>
+                    <span class="text-xs uppercase tracking-widest text-velvet-mehroon font-bold">View Details <i class="fas fa-arrow-right ml-1"></i></span>
+                </div>
+            </div>
+
+            <!-- Service Item 5 -->
+            <div class="glass-card rounded-md overflow-hidden group slide-up service-card-trigger cursor-pointer flex flex-col" style="transition-delay: 0.5s" data-title="Flower Decoration" data-desc="Using fresh exotic and traditional flowers to add a natural, aromatic, and romantic aesthetic to your venue. From Mandap setups to garlands." data-img="assets/floral_mandap.png">
+                <div class="h-64 overflow-hidden relative">
+                    <img src="assets/floral_mandap.png" alt="Flowers" class="w-full h-full object-cover transition duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-white bg-opacity-40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        <i class="fas fa-search-plus text-4xl text-velvet-mehroon"></i>
+                    </div>
+                </div>
+                <div class="p-8 flex-grow flex flex-col justify-between">
+                    <div>
+                        <h3 class="playfair text-2xl font-semibold mb-3">Flower Decoration</h3>
+                        <p class="text-gray-600 font-light leading-relaxed mb-6 text-sm">Using fresh exotic and traditional flowers to add a natural, aromatic, and romantic aesthetic to your venue.</p>
+                    </div>
+                    <span class="text-xs uppercase tracking-widest text-velvet-mehroon font-bold">View Details <i class="fas fa-arrow-right ml-1"></i></span>
+                </div>
+            </div>
+
+            <!-- Service Item 6 -->
+            <div class="glass-card rounded-md overflow-hidden group slide-up service-card-trigger cursor-pointer flex flex-col" style="transition-delay: 0.6s" data-title="Full Wedding Planning" data-desc="Leave all the stress to us. We manage DJ & sound, birthday parties, guest hospitality, venue booking, and even luxury car bookings for the bride and groom." data-img="assets/reception_seating.png">
+                <div class="h-64 overflow-hidden relative">
+                    <img src="assets/reception_seating.png" alt="Wedding Planner" class="w-full h-full object-cover transition duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-white bg-opacity-40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        <i class="fas fa-search-plus text-4xl text-velvet-mehroon"></i>
+                    </div>
+                </div>
+                <div class="p-8 flex-grow flex flex-col justify-between">
+                    <div>
+                        <h3 class="playfair text-2xl font-semibold mb-3">Full Wedding Planning</h3>
+                        <p class="text-gray-600 font-light leading-relaxed mb-6 text-sm">Leave all the stress to us. We manage DJ & sound, birthday parties, and even luxury car bookings for the bride and groom.</p>
+                    </div>
+                    <span class="text-xs uppercase tracking-widest text-velvet-mehroon font-bold">View Details <i class="fas fa-arrow-right ml-1"></i></span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Call to action block -->
+    <section class="py-24 max-w-4xl mx-auto px-4 text-center border-t border-gray-200 slide-up">
+        <h2 class="playfair text-3xl md:text-4xl font-bold mb-6">Need a custom package?</h2>
+        <p class="text-gray-600 font-light mb-8 max-w-2xl mx-auto">We understand that every event is unique. Get in touch with us to tailor a package that fits your specific needs and budget.</p>
+        <a href="contact.html" class="btn-premium px-8 py-3 rounded-sm text-sm uppercase tracking-widest font-bold inline-block">Request a Quote</a>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-50 pt-20 pb-10 border-t border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 lg:gap-16">
+                <!-- Footer content (same as index) -->
+                <div class="md:col-span-1">
+                    <a href="index.html" class="playfair text-2xl font-bold text-gray-800 mb-6 block">
+                        SHIVA <span class="text-velvet-mehroon">WEDDING</span>
+                    </a>
+                    <p class="text-gray-600 text-sm mb-6 leading-relaxed font-light">Making Your Dream Wedding Beautiful. Premium event management and decoration services tailored to your vision in Amethi and beyond.</p>
+                </div>
+                <div>
+                    <h4 class="uppercase tracking-widest text-sm font-semibold mb-6 text-white text-opacity-80">Quick Links</h4>
+                    <ul class="space-y-4 text-sm font-light">
+                        <li><a href="index.html" class="text-gray-600 hover:text-velvet-mehroon transition">Home</a></li>
+                        <li><a href="about.html" class="text-gray-600 hover:text-velvet-mehroon transition">About Us</a></li>
+                        <li><a href="services.html" class="text-gray-600 hover:text-velvet-mehroon transition">Services</a></li>
+                        <li><a href="gallery.html" class="text-gray-600 hover:text-velvet-mehroon transition">Gallery</a></li>
+                        <li><a href="contact.html" class="text-gray-600 hover:text-velvet-mehroon transition">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="uppercase tracking-widest text-sm font-semibold mb-6 text-white text-opacity-80">Our Services</h4>
+                    <ul class="space-y-4 text-sm font-light">
+                        <li><span class="text-gray-600">Stage Decoration</span></li>
+                        <li><span class="text-gray-600">Tent & Lighting Setup</span></li>
+                        <li><span class="text-gray-600">Premium Catering</span></li>
+                        <li><span class="text-gray-600">Flower Decoration</span></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="uppercase tracking-widest text-sm font-semibold mb-6 text-white text-opacity-80">Contact Us</h4>
+                    <ul class="space-y-5 text-sm font-light">
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt mt-1 mr-4 text-velvet-mehroon"></i>
+                            <span class="text-gray-600">Paharganj, Gauriganj,<br>Amethi, UP - 227409</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone mt-1 mr-4 text-velvet-mehroon"></i>
+                            <a href="tel:9919206913" class="text-gray-600 hover:text-velvet-mehroon transition">9919206913</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="mt-16 pt-8 border-t border-gray-200 text-center flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-500 text-xs tracking-wider">&copy; 2026 Shiva Wedding Planner. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/919919206913" target="_blank" class="float-wa" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Service Modal Structure -->
+    <div id="service-modal" class="service-modal">
+        <div class="service-modal-content">
+            <div class="close-modal"><i class="fas fa-times"></i></div>
+            <img id="modal-img" class="modal-header-img" src="" alt="Service Image">
+            <div class="modal-body">
+                <h2 id="modal-title" class="playfair text-4xl font-bold mb-4 text-gray-900"></h2>
+                <p id="modal-desc" class="text-gray-600 leading-relaxed text-lg mb-8"></p>
+                <div class="flex space-x-4 pb-4">
+                    <a href="contact.html" class="btn-premium px-8 py-3 rounded-sm text-sm uppercase tracking-widest font-bold text-white shadow-lg">Get A Quote</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

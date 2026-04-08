@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Testimonials | Shiva Wedding Planner</title>
+    <meta name="description" content="Read what our clients have to say about the wedding planning and decoration services by Shiva Wedding Planner.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'velvet-mehroon': '#800020',
+                        'dark-maroon': '#4a0012',
+                        'silver-white': '#f5f5f5',
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-gray-50 text-gray-800 selection:bg-velvet-mehroon selection:text-white">
+
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-400 bg-white py-4 border-b border-gray-200 border-opacity-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 tracking-wide">
+            <div class="flex justify-between items-center">
+                <div class="flex-shrink-0">
+                    <a href="index.html" class="playfair text-2xl md:text-3xl font-bold text-gray-800">
+                        SHIVA <span class="text-velvet-mehroon">WEDDING</span>
+                    </a>
+                </div>
+                <div class="hidden md:flex space-x-8 items-center text-sm font-medium uppercase">
+                    <a href="index.html" class="text-gray-800 hover:text-velvet-mehroon transition">Home</a>
+                    <a href="about.html" class="text-gray-800 hover:text-velvet-mehroon transition">About Us</a>
+                    <a href="services.html" class="text-gray-800 hover:text-velvet-mehroon transition">Services</a>
+                    <a href="gallery.html" class="text-gray-800 hover:text-velvet-mehroon transition">Gallery</a>
+                    <a href="testimonials.html" class="text-velvet-mehroon transition">Reviews</a>
+                    <a href="contact.html" class="btn-premium px-6 py-2 rounded-sm font-semibold tracking-widest text-xs">Let's Talk</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="menu-btn" class="text-gray-800 hover:text-velvet-mehroon focus:outline-none">
+                        <i class="fas fa-bars text-3xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white bg-opacity-95 backdrop-blur-md pb-6 pt-4 absolute w-full border-t border-gray-200 mt-4">
+            <div class="flex flex-col space-y-6 px-4 text-center font-medium uppercase tracking-widest">
+                <a href="index.html" class="text-gray-800 hover:text-velvet-mehroon text-lg">Home</a>
+                <a href="about.html" class="text-gray-800 hover:text-velvet-mehroon text-lg">About Us</a>
+                <a href="services.html" class="text-gray-800 hover:text-velvet-mehroon text-lg">Services</a>
+                <a href="gallery.html" class="text-gray-800 hover:text-velvet-mehroon text-lg">Gallery</a>
+                <a href="testimonials.html" class="text-velvet-mehroon text-lg">Reviews</a>
+                <a href="contact.html" class="text-velvet-mehroon font-bold text-lg border-b border-velvet-mehroon inline-block mx-auto pb-1">Let's Talk</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="pt-32 pb-20 bg-dark-maroon relative overflow-hidden">
+        <div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/stardust.png')] opacity-20 pointer-events-none"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10 slide-up">
+            <h1 class="playfair text-4xl md:text-5xl lg:text-6xl font-bold mb-4">Client <span class="text-gradient">Stories</span></h1>
+            <p class="text-gray-600 tracking-widest uppercase text-sm font-medium">Hear from the families we've celebrated with</p>
+        </div>
+    </section>
+
+    <!-- Testimonials Grid -->
+    <section class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+            
+            <!-- Review 1 -->
+            <div class="glass-card p-10 rounded-sm relative slide-up" style="transition-delay: 0.1s">
+                <i class="fas fa-quote-right absolute top-10 right-10 text-4xl text-velvet-mehroon opacity-20"></i>
+                <div class="flex text-velvet-mehroon mb-4">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p class="text-gray-600 font-light leading-relaxed mb-8 italic text-lg">"Shiva Wedding Planner made our daughter's wedding look like a set from a Bollywood movie. The floral arrangements and lighting were perfect. They handled everything so we could just enjoy the day."</p>
+                <div class="flex items-center">
+                    <div class="w-12 h-12 bg-velvet-mehroon rounded-full flex items-center justify-center text-white font-bold playfair text-xl">R</div>
+                    <div class="ml-4">
+                        <h4 class="font-medium text-white uppercase tracking-wider text-sm">Rajesh Kumar</h4>
+                        <p class="text-xs text-velvet-mehroon">Amethi</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Review 2 -->
+            <div class="glass-card p-10 rounded-sm relative slide-up" style="transition-delay: 0.2s">
+                <i class="fas fa-quote-right absolute top-10 right-10 text-4xl text-velvet-mehroon opacity-20"></i>
+                <div class="flex text-velvet-mehroon mb-4">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p class="text-gray-600 font-light leading-relaxed mb-8 italic text-lg">"We were looking for a premium setup within our budget and they delivered exactly that. The stage decoration was highly praised by all our guests. Highly recommended!"</p>
+                <div class="flex items-center">
+                    <div class="w-12 h-12 bg-velvet-mehroon rounded-full flex items-center justify-center text-white font-bold playfair text-xl">S</div>
+                    <div class="ml-4">
+                        <h4 class="font-medium text-white uppercase tracking-wider text-sm">Sumit & Neha</h4>
+                        <p class="text-xs text-velvet-mehroon">Gauriganj</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Review 3 -->
+            <div class="glass-card p-10 rounded-sm relative slide-up" style="transition-delay: 0.3s">
+                <i class="fas fa-quote-right absolute top-10 right-10 text-4xl text-velvet-mehroon opacity-20"></i>
+                <div class="flex text-velvet-mehroon mb-4">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                </div>
+                <p class="text-gray-600 font-light leading-relaxed mb-8 italic text-lg">"From the catering to the DJ setup, everything was flawless. The team is very professional and responsive. They really understand how to blend traditional elements with modern designs."</p>
+                <div class="flex items-center">
+                    <div class="w-12 h-12 bg-velvet-mehroon rounded-full flex items-center justify-center text-white font-bold playfair text-xl">A</div>
+                    <div class="ml-4">
+                        <h4 class="font-medium text-white uppercase tracking-wider text-sm">Amit Singh</h4>
+                        <p class="text-xs text-velvet-mehroon">Sultanpur</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Review 4 -->
+            <div class="glass-card p-10 rounded-sm relative slide-up" style="transition-delay: 0.4s">
+                <i class="fas fa-quote-right absolute top-10 right-10 text-4xl text-velvet-mehroon opacity-20"></i>
+                <div class="flex text-velvet-mehroon mb-4">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p class="text-gray-600 font-light leading-relaxed mb-8 italic text-lg">"The attention to detail is what sets Shiva Wedding Planner apart. Even the smallest elements of the tent setup were done beautifully. It felt like a royal wedding."</p>
+                <div class="flex items-center">
+                    <div class="w-12 h-12 bg-velvet-mehroon rounded-full flex items-center justify-center text-white font-bold playfair text-xl">V</div>
+                    <div class="ml-4">
+                        <h4 class="font-medium text-white uppercase tracking-wider text-sm">Vikas & Pooja</h4>
+                        <p class="text-xs text-velvet-mehroon">Lucknow</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Call to action block -->
+    <section class="py-24 max-w-4xl mx-auto px-4 text-center border-t border-gray-200 slide-up">
+        <h2 class="playfair text-3xl md:text-4xl font-bold mb-6">Be our next success story</h2>
+        <p class="text-gray-600 font-light mb-8 max-w-2xl mx-auto">Let us provide you with an unforgettable experience just like we have for countless other happy couples.</p>
+        <a href="contact.html" class="btn-premium px-8 py-3 rounded-sm text-sm uppercase tracking-widest font-bold inline-block">Start Planning</a>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-50 pt-20 pb-10 border-t border-gray-200 mt-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 lg:gap-16">
+                <!-- Footer content (same as index) -->
+                <div class="md:col-span-1">
+                    <a href="index.html" class="playfair text-2xl font-bold text-gray-800 mb-6 block">
+                        SHIVA <span class="text-velvet-mehroon">WEDDING</span>
+                    </a>
+                    <p class="text-gray-600 text-sm mb-6 leading-relaxed font-light">Making Your Dream Wedding Beautiful. Premium event management and decoration services tailored to your vision in Amethi and beyond.</p>
+                </div>
+                <div>
+                    <h4 class="uppercase tracking-widest text-sm font-semibold mb-6 text-white text-opacity-80">Quick Links</h4>
+                    <ul class="space-y-4 text-sm font-light">
+                        <li><a href="index.html" class="text-gray-600 hover:text-velvet-mehroon transition">Home</a></li>
+                        <li><a href="about.html" class="text-gray-600 hover:text-velvet-mehroon transition">About Us</a></li>
+                        <li><a href="services.html" class="text-gray-600 hover:text-velvet-mehroon transition">Services</a></li>
+                        <li><a href="gallery.html" class="text-gray-600 hover:text-velvet-mehroon transition">Gallery</a></li>
+                        <li><a href="contact.html" class="text-gray-600 hover:text-velvet-mehroon transition">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="uppercase tracking-widest text-sm font-semibold mb-6 text-white text-opacity-80">Contact Us</h4>
+                    <ul class="space-y-5 text-sm font-light">
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt mt-1 mr-4 text-velvet-mehroon"></i>
+                            <span class="text-gray-600">Paharganj, Gauriganj,<br>Amethi, UP - 227409</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone mt-1 mr-4 text-velvet-mehroon"></i>
+                            <a href="tel:9919206913" class="text-gray-600 hover:text-velvet-mehroon transition">9919206913</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="mt-16 pt-8 border-t border-gray-200 text-center flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-500 text-xs tracking-wider">&copy; 2026 Shiva Wedding Planner. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/919919206913" target="_blank" class="float-wa" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>

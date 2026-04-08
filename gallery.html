@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Shiva Wedding Planner</title>
+    <meta name="description" content="View our portfolio of stunning wedding decorations, lighting setups, and grand events perfectly executed by Shiva Wedding Planner.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'velvet-mehroon': '#800020',
+                        'dark-maroon': '#4a0012',
+                        'silver-white': '#f5f5f5',
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-gray-50 text-gray-800 selection:bg-velvet-mehroon selection:text-white">
+
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-400 bg-white py-4 border-b border-gray-200 border-opacity-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 tracking-wide">
+            <div class="flex justify-between items-center">
+                <div class="flex-shrink-0">
+                    <a href="index.html" class="playfair text-2xl md:text-3xl font-bold text-gray-800">
+                        SHIVA <span class="text-velvet-mehroon">WEDDING</span>
+                    </a>
+                </div>
+                <div class="hidden md:flex space-x-8 items-center text-sm font-medium uppercase">
+                    <a href="index.html" class="text-gray-800 hover:text-velvet-mehroon transition">Home</a>
+                    <a href="about.html" class="text-gray-800 hover:text-velvet-mehroon transition">About Us</a>
+                    <a href="services.html" class="text-gray-800 hover:text-velvet-mehroon transition">Services</a>
+                    <a href="gallery.html" class="text-velvet-mehroon transition">Gallery</a>
+                    <a href="testimonials.html" class="text-gray-800 hover:text-velvet-mehroon transition">Reviews</a>
+                    <a href="contact.html" class="btn-premium px-6 py-2 rounded-sm font-semibold tracking-widest text-xs">Let's Talk</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="menu-btn" class="text-gray-800 hover:text-velvet-mehroon focus:outline-none">
+                        <i class="fas fa-bars text-3xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white bg-opacity-95 backdrop-blur-md pb-6 pt-4 absolute w-full border-t border-gray-200 mt-4">
+            <div class="flex flex-col space-y-6 px-4 text-center font-medium uppercase tracking-widest">
+                <a href="index.html" class="text-gray-800 hover:text-velvet-mehroon text-lg">Home</a>
+                <a href="about.html" class="text-gray-800 hover:text-velvet-mehroon text-lg">About Us</a>
+                <a href="services.html" class="text-gray-800 hover:text-velvet-mehroon text-lg">Services</a>
+                <a href="gallery.html" class="text-velvet-mehroon text-lg">Gallery</a>
+                <a href="testimonials.html" class="text-gray-800 hover:text-velvet-mehroon text-lg">Reviews</a>
+                <a href="contact.html" class="text-velvet-mehroon font-bold text-lg border-b border-velvet-mehroon inline-block mx-auto pb-1">Let's Talk</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="pt-32 pb-20 bg-dark-maroon relative overflow-hidden">
+        <div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/stardust.png')] opacity-20 pointer-events-none"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10 slide-up">
+            <h1 class="playfair text-4xl md:text-5xl lg:text-6xl font-bold mb-4">Our <span class="text-gradient">Gallery</span></h1>
+            <p class="text-gray-600 tracking-widest uppercase text-sm font-medium">A glimpse into our magical creations</p>
+        </div>
+    </section>
+
+    <!-- Gallery Grid -->
+    <section class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            
+            <a href="#" class="gallery-item hover-zoom-container h-80 rounded-sm slide-up cursor-pointer">
+                <img src="assets/stage_decor.png" alt="Wedding Stage 1" class="w-full h-full object-cover">
+                <div class="hover-overlay">
+                    <i class="fas fa-search-plus text-3xl text-white opacity-80 self-center m-auto"></i>
+                </div>
+            </a>
+            
+            <a href="#" class="gallery-item hover-zoom-container h-80 rounded-sm slide-up cursor-pointer" style="transition-delay: 0.1s">
+                <img src="assets/tent_lighting.png" alt="Lighting Setup" class="w-full h-full object-cover">
+                <div class="hover-overlay">
+                    <i class="fas fa-search-plus text-3xl text-white opacity-80 self-center m-auto"></i>
+                </div>
+            </a>
+            
+            <a href="#" class="gallery-item hover-zoom-container h-80 rounded-sm slide-up cursor-pointer" style="transition-delay: 0.2s">
+                <img src="assets/floral_mandap.png" alt="Floral Decor" class="w-full h-full object-cover">
+                 <div class="hover-overlay">
+                    <i class="fas fa-search-plus text-3xl text-white opacity-80 self-center m-auto"></i>
+                </div>
+            </a>
+            
+            <a href="#" class="gallery-item hover-zoom-container h-80 rounded-sm slide-up cursor-pointer">
+                <img src="assets/reception_seating.png" alt="Venue Setup" class="w-full h-full object-cover">
+                 <div class="hover-overlay">
+                    <i class="fas fa-search-plus text-3xl text-white opacity-80 self-center m-auto"></i>
+                </div>
+            </a>
+
+            <a href="#" class="gallery-item hover-zoom-container h-80 rounded-sm slide-up cursor-pointer" style="transition-delay: 0.1s">
+                <img src="https://images.unsplash.com/photo-1519741497674-611481863552?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Wedding Chairs" class="w-full h-full object-cover">
+                 <div class="hover-overlay">
+                    <i class="fas fa-search-plus text-3xl text-white opacity-80 self-center m-auto"></i>
+                </div>
+            </a>
+
+            <a href="#" class="gallery-item hover-zoom-container h-80 rounded-sm slide-up cursor-pointer" style="transition-delay: 0.2s">
+                <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Evening Setup" class="w-full h-full object-cover">
+                 <div class="hover-overlay">
+                    <i class="fas fa-search-plus text-3xl text-white opacity-80 self-center m-auto"></i>
+                </div>
+            </a>
+
+            <a href="#" class="gallery-item hover-zoom-container h-80 rounded-sm slide-up cursor-pointer">
+                <img src="https://images.unsplash.com/photo-1544253107-1b0b6c6b30f4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Couple" class="w-full h-full object-cover">
+                 <div class="hover-overlay">
+                    <i class="fas fa-search-plus text-3xl text-white opacity-80 self-center m-auto"></i>
+                </div>
+            </a>
+
+            <a href="#" class="gallery-item hover-zoom-container h-80 rounded-sm slide-up cursor-pointer" style="transition-delay: 0.1s">
+                <img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Night Tent" class="w-full h-full object-cover">
+                 <div class="hover-overlay">
+                    <i class="fas fa-search-plus text-3xl text-white opacity-80 self-center m-auto"></i>
+                </div>
+            </a>
+
+            <a href="#" class="gallery-item hover-zoom-container h-80 rounded-sm slide-up cursor-pointer" style="transition-delay: 0.2s">
+                <img src="https://images.unsplash.com/photo-1555244162-803834f70033?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Food Setup" class="w-full h-full object-cover">
+                 <div class="hover-overlay">
+                    <i class="fas fa-search-plus text-3xl text-white opacity-80 self-center m-auto"></i>
+                </div>
+            </a>
+            
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox">
+        <span class="close-lightbox">&times;</span>
+        <img class="lightbox-content" id="lightbox-img">
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-50 pt-20 pb-10 border-t border-gray-200 mt-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 lg:gap-16">
+                <!-- Footer content (same as index) -->
+                <div class="md:col-span-1">
+                    <a href="index.html" class="playfair text-2xl font-bold text-gray-800 mb-6 block">
+                        SHIVA <span class="text-velvet-mehroon">WEDDING</span>
+                    </a>
+                    <p class="text-gray-600 text-sm mb-6 leading-relaxed font-light">Making Your Dream Wedding Beautiful. Premium event management and decoration services tailored to your vision in Amethi and beyond.</p>
+                </div>
+                <div>
+                    <h4 class="uppercase tracking-widest text-sm font-semibold mb-6 text-white text-opacity-80">Quick Links</h4>
+                    <ul class="space-y-4 text-sm font-light">
+                        <li><a href="index.html" class="text-gray-600 hover:text-velvet-mehroon transition">Home</a></li>
+                        <li><a href="about.html" class="text-gray-600 hover:text-velvet-mehroon transition">About Us</a></li>
+                        <li><a href="services.html" class="text-gray-600 hover:text-velvet-mehroon transition">Services</a></li>
+                        <li><a href="gallery.html" class="text-gray-600 hover:text-velvet-mehroon transition">Gallery</a></li>
+                        <li><a href="contact.html" class="text-gray-600 hover:text-velvet-mehroon transition">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="uppercase tracking-widest text-sm font-semibold mb-6 text-white text-opacity-80">Contact Us</h4>
+                    <ul class="space-y-5 text-sm font-light">
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt mt-1 mr-4 text-velvet-mehroon"></i>
+                            <span class="text-gray-600">Paharganj, Gauriganj,<br>Amethi, UP - 227409</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone mt-1 mr-4 text-velvet-mehroon"></i>
+                            <a href="tel:9919206913" class="text-gray-600 hover:text-velvet-mehroon transition">9919206913</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="mt-16 pt-8 border-t border-gray-200 text-center flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-500 text-xs tracking-wider">&copy; 2026 Shiva Wedding Planner. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/919919206913" target="_blank" class="float-wa" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
